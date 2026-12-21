@@ -1,0 +1,12 @@
+node_modules/
+.venv/
+.expo/
+.sites-runtime/
+dist/
+android/
+ios/
+.DS_Store
+assets/krishna-original.jpg
+
+# Local Netlify folder
+.netlify

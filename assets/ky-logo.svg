@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#375D28"/>
+  <rect x="52" y="52" width="408" height="408" rx="72" fill="#F5F7F2" opacity="0.08"/>
+  <text x="256" y="327" text-anchor="middle" font-family="monospace, ui-monospace, SFMono-Regular" font-size="210" font-weight="800" letter-spacing="-24" fill="#D3F79E">ky.</text>
+</svg>

@@ -1,0 +1,14 @@
+{
+  "expo": {
+    "name": "Krishna Yadav | ky.",
+    "slug": "ky-portfolio",
+    "version": "2.0.0",
+    "orientation": "default",
+    "userInterfaceStyle": "automatic",
+    "platforms": ["ios","android","web"],
+    "icon":"./assets/krishna.jpg",
+    "ios": {"supportsTablet": true,"bundleIdentifier":"dev.krishnayadav.portfolio"},
+    "android": {"package":"dev.krishnayadav.portfolio"},
+    "web": {"bundler":"metro","output":"single","favicon":"./assets/ky-logo.png","name":"Krishna Yadav | ky."}
+  }
+}
