@@ -19,6 +19,8 @@ For a phone or tablet, connect it to the same Wi-Fi as your Mac. Open the QR cod
 
 ## Publish the website
 
+Live portfolio: https://krishnayadav-dev.netlify.app
+
 1. For an immediate static deployment, upload the contents of dist to the root of your static host. index.html and the _expo, assets and profile.html entries must be served together. To serve it locally, run python3 -m http.server 8080 --directory dist and open http://localhost:8080.
 2. For deployment from Git, commit the project plus package-lock.json. Configure the host to use Node 22.13+ and npm ci for installation, npm run build as the build command, and dist as the output directory.
 3. Open the deployed HTTPS URL from a phone, tablet, and desktop. For the printable profile, open Recruiter summary then Printable profile.
